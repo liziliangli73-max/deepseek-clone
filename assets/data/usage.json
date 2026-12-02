@@ -1,22 +1,16 @@
 {
-  "generated_at": "2026-12-01T14:01:17+08:00",
+  "generated_at": "2026-12-02T14:02:53+08:00",
   "period": "30d",
   "model": "deepseek-v4.1-flash",
-  "calls": 35777,
-  "input_tokens": 483706849,
-  "cache_read_tokens": 7727572705,
-  "output_tokens": 19631257,
-  "total_tokens": 8230910811,
-  "cost_cny": 874.38,
+  "calls": 36731,
+  "input_tokens": 490413698,
+  "cache_read_tokens": 7932303969,
+  "output_tokens": 20236704,
+  "total_tokens": 8442954371,
+  "cost_cny": 893.31,
   "topup_cny": 667.0,
-  "balance_cny": -207.38,
+  "balance_cny": -226.31,
   "daily": [
-    {
-      "date": "2026-11-02",
-      "calls": 0,
-      "tokens": 0,
-      "cost": 0.0
-    },
     {
       "date": "2026-11-03",
       "calls": 0,
@@ -187,9 +181,15 @@
     },
     {
       "date": "2026-12-01",
-      "calls": 288,
-      "tokens": 88319580,
-      "cost": 5.359291880000005
+      "calls": 746,
+      "tokens": 229633674,
+      "cost": 13.886403320000005
+    },
+    {
+      "date": "2026-12-02",
+      "calls": 496,
+      "tokens": 70729466,
+      "cost": 10.400442959999992
     }
   ],
   "pro": {
@@ -197,12 +197,6 @@
     "total_tokens": 41743764,
     "cost_cny": 3.44,
     "daily": [
-      {
-        "date": "2026-11-02",
-        "calls": 0,
-        "tokens": 0,
-        "cost": 0.0
-      },
       {
         "date": "2026-11-03",
         "calls": 0,
@@ -373,6 +367,12 @@
       },
       {
         "date": "2026-12-01",
+        "calls": 0,
+        "tokens": 0,
+        "cost": 0.0
+      },
+      {
+        "date": "2026-12-02",
         "calls": 0,
         "tokens": 0,
         "cost": 0.0
