@@ -1,27 +1,21 @@
 {
-  "generated_at": "2026-12-03T19:02:06+08:00",
+  "generated_at": "2026-12-04T14:00:24+08:00",
   "period": "30d",
   "model": "deepseek-v4.1-flash",
-  "calls": 36950,
-  "input_tokens": 491939352,
-  "cache_read_tokens": 7983308513,
-  "output_tokens": 20317491,
-  "total_tokens": 8495565356,
-  "cost_cny": 897.59,
+  "calls": 37053,
+  "input_tokens": 491975726,
+  "cache_read_tokens": 7969730529,
+  "output_tokens": 20331080,
+  "total_tokens": 8482037335,
+  "cost_cny": 896.95,
   "topup_cny": 667.0,
-  "balance_cny": -230.59,
+  "balance_cny": -229.95,
   "daily": [
     {
-      "date": "2026-11-04",
-      "calls": 172,
-      "tokens": 21609603,
-      "cost": 3.351157920000001
-    },
-    {
       "date": "2026-11-05",
-      "calls": 475,
-      "tokens": 85134176,
-      "cost": 8.216126080000002
+      "calls": 261,
+      "tokens": 22343548,
+      "cost": 4.1448700800000005
     },
     {
       "date": "2026-11-06",
@@ -187,27 +181,27 @@
     },
     {
       "date": "2026-12-03",
-      "calls": 220,
-      "tokens": 49713174,
-      "cost": 3.0193477200000016
+      "calls": 375,
+      "tokens": 79235315,
+      "cost": 5.8740898800000005
+    },
+    {
+      "date": "2026-12-04",
+      "calls": 334,
+      "tokens": 41350069,
+      "cost": 3.9252623199999968
     }
   ],
   "pro": {
-    "calls": 214,
-    "total_tokens": 41743764,
-    "cost_cny": 3.44,
+    "calls": 195,
+    "total_tokens": 33765209,
+    "cost_cny": 2.67,
     "daily": [
       {
-        "date": "2026-11-04",
-        "calls": 1,
-        "tokens": 18,
-        "cost": 2.1e-05
-      },
-      {
         "date": "2026-11-05",
-        "calls": 18,
-        "tokens": 7978537,
-        "cost": 0.7672973999999999
+        "calls": 0,
+        "tokens": 0,
+        "cost": 0.0
       },
       {
         "date": "2026-11-06",
@@ -373,6 +367,12 @@
       },
       {
         "date": "2026-12-03",
+        "calls": 0,
+        "tokens": 0,
+        "cost": 0.0
+      },
+      {
+        "date": "2026-12-04",
         "calls": 0,
         "tokens": 0,
         "cost": 0.0
