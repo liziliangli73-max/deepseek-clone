@@ -1,28 +1,16 @@
 {
-  "generated_at": "2026-12-04T14:00:24+08:00",
+  "generated_at": "2026-12-06T14:25:15+08:00",
   "period": "30d",
   "model": "deepseek-v4.1-flash",
-  "calls": 37053,
-  "input_tokens": 491975726,
-  "cache_read_tokens": 7969730529,
-  "output_tokens": 20331080,
-  "total_tokens": 8482037335,
-  "cost_cny": 896.95,
+  "calls": 35995,
+  "input_tokens": 487647129,
+  "cache_read_tokens": 7846716129,
+  "output_tokens": 19343955,
+  "total_tokens": 8353707213,
+  "cost_cny": 876.14,
   "topup_cny": 667.0,
-  "balance_cny": -229.95,
+  "balance_cny": -209.14,
   "daily": [
-    {
-      "date": "2026-11-05",
-      "calls": 261,
-      "tokens": 22343548,
-      "cost": 4.1448700800000005
-    },
-    {
-      "date": "2026-11-06",
-      "calls": 816,
-      "tokens": 106444288,
-      "cost": 16.685535079999994
-    },
     {
       "date": "2026-11-07",
       "calls": 1148,
@@ -187,9 +175,21 @@
     },
     {
       "date": "2026-12-04",
-      "calls": 334,
-      "tokens": 41350069,
-      "cost": 3.9252623199999968
+      "calls": 353,
+      "tokens": 41807783,
+      "cost": 3.949262279999997
+    },
+    {
+      "date": "2026-12-05",
+      "calls": 0,
+      "tokens": 0,
+      "cost": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "calls": 0,
+      "tokens": 0,
+      "cost": 0.0
     }
   ],
   "pro": {
@@ -197,18 +197,6 @@
     "total_tokens": 33765209,
     "cost_cny": 2.67,
     "daily": [
-      {
-        "date": "2026-11-05",
-        "calls": 0,
-        "tokens": 0,
-        "cost": 0.0
-      },
-      {
-        "date": "2026-11-06",
-        "calls": 0,
-        "tokens": 0,
-        "cost": 0.0
-      },
       {
         "date": "2026-11-07",
         "calls": 0,
@@ -373,6 +361,18 @@
       },
       {
         "date": "2026-12-04",
+        "calls": 0,
+        "tokens": 0,
+        "cost": 0.0
+      },
+      {
+        "date": "2026-12-05",
+        "calls": 0,
+        "tokens": 0,
+        "cost": 0.0
+      },
+      {
+        "date": "2026-12-06",
         "calls": 0,
         "tokens": 0,
         "cost": 0.0
