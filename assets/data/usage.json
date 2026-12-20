@@ -1,33 +1,27 @@
 {
-  "generated_at": "2026-12-19T14:02:15+08:00",
+  "generated_at": "2026-12-20T14:00:45+08:00",
   "period": "30d",
   "model": "deepseek-v4.1-flash",
-  "calls": 17566,
-  "input_tokens": 258091196,
-  "cache_read_tokens": 2831991267,
-  "output_tokens": 10249798,
-  "total_tokens": 3100332261,
-  "cost_cny": 458.61,
+  "calls": 16184,
+  "input_tokens": 202600503,
+  "cache_read_tokens": 2699901795,
+  "output_tokens": 9767404,
+  "total_tokens": 2912269702,
+  "cost_cny": 342.81,
   "topup_cny": 667.0,
-  "balance_cny": 208.39,
+  "balance_cny": 324.19,
   "daily": [
     {
-      "date": "2026-11-20",
-      "calls": 1921,
-      "tokens": 338041131,
-      "cost": 123.56902848
-    },
-    {
       "date": "2026-11-21",
-      "calls": 1229,
-      "tokens": 171338750,
-      "cost": 27.645931040000008
+      "calls": 1089,
+      "tokens": 144913336,
+      "cost": 25.8843526
     },
     {
       "date": "2026-11-22",
-      "calls": 1330,
-      "tokens": 136562160,
-      "cost": 10.208168800000012
+      "calls": 1331,
+      "tokens": 136667110,
+      "cost": 10.212341720000012
     },
     {
       "date": "2026-11-23",
@@ -37,9 +31,9 @@
     },
     {
       "date": "2026-11-24",
-      "calls": 1557,
-      "tokens": 273766131,
-      "cost": 25.822736840000008
+      "calls": 1558,
+      "tokens": 273890337,
+      "cost": 25.827096240000014
     },
     {
       "date": "2026-11-25",
@@ -187,9 +181,15 @@
     },
     {
       "date": "2026-12-19",
-      "calls": 366,
-      "tokens": 99945795,
-      "cost": 4.9716776799999955
+      "calls": 1042,
+      "tokens": 275870633,
+      "cost": 14.254496000000028
+    },
+    {
+      "date": "2026-12-20",
+      "calls": 1,
+      "tokens": 249992,
+      "cost": 0.24217984
     }
   ],
   "pro": {
@@ -197,12 +197,6 @@
     "total_tokens": 4987559,
     "cost_cny": 1.72,
     "daily": [
-      {
-        "date": "2026-11-20",
-        "calls": 0,
-        "tokens": 0,
-        "cost": 0.0
-      },
       {
         "date": "2026-11-21",
         "calls": 0,
@@ -373,6 +367,12 @@
       },
       {
         "date": "2026-12-19",
+        "calls": 0,
+        "tokens": 0,
+        "cost": 0.0
+      },
+      {
+        "date": "2026-12-20",
         "calls": 0,
         "tokens": 0,
         "cost": 0.0
