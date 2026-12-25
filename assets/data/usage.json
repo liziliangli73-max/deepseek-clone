@@ -1,33 +1,27 @@
 {
-  "generated_at": "2026-12-24T17:16:17+08:00",
+  "generated_at": "2026-12-25T14:00:43+08:00",
   "period": "30d",
   "model": "deepseek-v4.1-flash",
-  "calls": 12160,
-  "input_tokens": 166264250,
-  "cache_read_tokens": 2260995703,
-  "output_tokens": 7401630,
-  "total_tokens": 2434661583,
-  "cost_cny": 280.54,
+  "calls": 11166,
+  "input_tokens": 149287219,
+  "cache_read_tokens": 2088200951,
+  "output_tokens": 6825886,
+  "total_tokens": 2244314056,
+  "cost_cny": 256.12,
   "topup_cny": 667.0,
-  "balance_cny": 386.46,
+  "balance_cny": 410.88,
   "daily": [
     {
-      "date": "2026-11-25",
-      "calls": 871,
-      "tokens": 158471750,
-      "cost": 22.98969911999999
-    },
-    {
       "date": "2026-11-26",
-      "calls": 1129,
-      "tokens": 143837892,
-      "cost": 44.33893151999998
+      "calls": 1001,
+      "tokens": 111995438,
+      "cost": 42.848815799999976
     },
     {
       "date": "2026-11-27",
-      "calls": 1487,
-      "tokens": 244126168,
-      "cost": 42.10161532
+      "calls": 1488,
+      "tokens": 244216646,
+      "cost": 42.17126684
     },
     {
       "date": "2026-11-28",
@@ -49,9 +43,9 @@
     },
     {
       "date": "2026-12-01",
-      "calls": 747,
-      "tokens": 229757475,
-      "cost": 13.892374120000005
+      "calls": 746,
+      "tokens": 229633674,
+      "cost": 13.886403320000005
     },
     {
       "date": "2026-12-02",
@@ -190,6 +184,12 @@
       "calls": 0,
       "tokens": 0,
       "cost": 0.0
+    },
+    {
+      "date": "2026-12-25",
+      "calls": 5,
+      "tokens": 0,
+      "cost": 0.0
     }
   ],
   "pro": {
@@ -197,12 +197,6 @@
     "total_tokens": 4987559,
     "cost_cny": 1.72,
     "daily": [
-      {
-        "date": "2026-11-25",
-        "calls": 0,
-        "tokens": 0,
-        "cost": 0.0
-      },
       {
         "date": "2026-11-26",
         "calls": 67,
@@ -373,6 +367,12 @@
       },
       {
         "date": "2026-12-24",
+        "calls": 0,
+        "tokens": 0,
+        "cost": 0.0
+      },
+      {
+        "date": "2026-12-25",
         "calls": 0,
         "tokens": 0,
         "cost": 0.0
